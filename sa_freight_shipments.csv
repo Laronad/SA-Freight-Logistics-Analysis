@@ -1,0 +1,31 @@
+Shipment_ID,Dispatch_Date,Origin,Destination,Corridor,Carrier,Vehicle_Type,Distance_Km,Planned_Hours,Actual_Hours,Fuel_Litres,Fuel_Cost_ZAR,Cargo_Value_ZAR,Delivery_Status,Delay_Reason
+SHP-1001,2026-09-01,Durban Port,Johannesburg,N3 Corridor,Unitrans Freight,Superlink Interlink,568,8.5,11.0,285,6270,450000,Delayed,Port Congestion
+SHP-1002,2026-09-01,Cape Town,Johannesburg,N1 Corridor,Imperial Logistics,Refrigerated Truck,1398,16.0,16.5,560,12320,820000,On Time,None
+SHP-1003,2026-09-02,Johannesburg,Gaborone,Trans-Kalahari/N4,Manica Cross-Border,Tautliner,360,5.5,9.5,145,3190,310000,Delayed,Border Customs Delay
+SHP-1004,2026-09-02,Durban Port,Pretoria,N3 Corridor,Value Logistics,Superlink Interlink,625,9.0,9.0,310,6820,510000,On Time,None
+SHP-1005,2026-09-03,Gqeberha,Johannesburg,N10/N1 Corridor,Super Group,Flatbed Truck,1065,13.0,15.5,440,9680,390000,Delayed,Roadworks & Traffic
+SHP-1006,2026-09-03,Johannesburg,Musina (Beitbridge),N1 North Corridor,DSV Road,Superlink Interlink,525,7.5,14.0,265,5830,670000,Delayed,Border Customs Delay
+SHP-1007,2026-09-04,Durban Port,Johannesburg,N3 Corridor,Unitrans Freight,Superlink Interlink,568,8.5,8.5,280,6160,480000,On Time,None
+SHP-1008,2026-09-04,Cape Town,Bloemfontein,N1 Corridor,Value Logistics,Tautliner,1004,11.5,11.5,390,8580,295000,On Time,None
+SHP-1009,2026-09-05,Durban Port,Johannesburg,N3 Corridor,Super Group,Refrigerated Truck,568,8.5,12.5,305,6710,910000,Delayed,Port Congestion
+SHP-1010,2026-09-05,Johannesburg,Cape Town,N1 Corridor,Imperial Logistics,Superlink Interlink,1398,16.0,18.0,690,15180,750000,Delayed,Weather Delay
+SHP-1011,2026-09-06,Richards Bay,Johannesburg,N2/N11 Corridor,Unitrans Freight,Tipper/Bulk,590,9.0,9.0,300,6600,410000,On Time,None
+SHP-1012,2026-09-06,Johannesburg,Gaborone,Trans-Kalahari/N4,DSV Road,Tautliner,360,5.5,6.0,140,3080,280000,On Time,None
+SHP-1013,2026-09-07,Durban Port,Johannesburg,N3 Corridor,Value Logistics,Superlink Interlink,568,8.5,10.5,290,6380,530000,Delayed,Truck Breakdown
+SHP-1014,2026-09-07,Cape Town,Gqeberha,N2 Garden Route,Super Group,Tautliner,750,9.5,9.5,295,6490,340000,On Time,None
+SHP-1015,2026-09-08,Johannesburg,Musina (Beitbridge),N1 North Corridor,Manica Cross-Border,Superlink Interlink,525,7.5,15.5,270,5940,720000,Delayed,Border Customs Delay
+SHP-1016,2026-09-08,Durban Port,Bloemfontein,N3/N5 Corridor,Imperial Logistics,Tautliner,634,8.5,8.5,250,5500,360000,On Time,None
+SHP-1017,2026-09-09,Durban Port,Johannesburg,N3 Corridor,Unitrans Freight,Refrigerated Truck,568,8.5,11.5,310,6820,890000,Delayed,Port Congestion
+SHP-1018,2026-09-09,Pretoria,Polokwane,N1 North Corridor,Value Logistics,Tautliner,265,3.5,3.5,105,2310,210000,On Time,None
+SHP-1019,2026-09-10,Cape Town,Johannesburg,N1 Corridor,DSV Road,Superlink Interlink,1398,16.0,16.0,680,14960,840000,On Time,None
+SHP-1020,2026-09-10,Durban Port,Johannesburg,N3 Corridor,Super Group,Superlink Interlink,568,8.5,13.0,295,6490,610000,Delayed,Port Congestion
+SHP-1021,2026-09-11,Johannesburg,Gaborone,Trans-Kalahari/N4,Manica Cross-Border,Tautliner,360,5.5,8.5,148,3256,330000,Delayed,Border Customs Delay
+SHP-1022,2026-09-11,Richards Bay,Pretoria,N2/N11 Corridor,Unitrans Freight,Tipper/Bulk,630,9.5,9.5,320,7040,440000,On Time,None
+SHP-1023,2026-09-12,Durban Port,Johannesburg,N3 Corridor,Imperial Logistics,Superlink Interlink,568,8.5,8.5,278,6116,495000,On Time,None
+SHP-1024,2026-09-12,Gqeberha,Cape Town,N2 Garden Route,Value Logistics,Refrigerated Truck,750,9.5,11.0,315,6930,640000,Delayed,Weather Delay
+SHP-1025,2026-09-13,Johannesburg,Musina (Beitbridge),N1 North Corridor,DSV Road,Superlink Interlink,525,7.5,12.5,260,5720,590000,Delayed,Border Customs Delay
+SHP-1026,2026-09-13,Durban Port,Johannesburg,N3 Corridor,Unitrans Freight,Superlink Interlink,568,8.5,9.0,282,6204,470000,On Time,None
+SHP-1027,2026-09-14,Cape Town,Johannesburg,N1 Corridor,Super Group,Tautliner,1398,16.0,19.5,580,12760,520000,Delayed,Truck Breakdown
+SHP-1028,2026-09-14,Durban Port,Pretoria,N3 Corridor,Imperial Logistics,Refrigerated Truck,625,9.0,9.0,325,7150,870000,On Time,None
+SHP-1029,2026-09-15,Johannesburg,Gaborone,Trans-Kalahari/N4,Unitrans Freight,Tautliner,360,5.5,5.5,138,3036,290000,On Time,None
+SHP-1030,2026-09-15,Durban Port,Johannesburg,N3 Corridor,Value Logistics,Superlink Interlink,568,8.5,12.0,292,6424,560000,Delayed,Port Congestion
